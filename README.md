@@ -8,7 +8,7 @@ dengan ikon dan nama sendiri.
 2. Settings > Pages > Source: branch `main`, folder `/ (root)`.
 3. Buka `https://USERNAME.github.io/NAMA-REPO/` di Safari iPhone.
 4. Pilih aplikasi, lalu Bagikan > Add to Home Screen.
-5. Buka dari ikon di Layar Utama, otomatis menuju aplikasinya.
+5. Buka dari ikon di Layar Utama, aplikasi tampil penuh layar.
 
 ## Daftar
 | Nama | Folder | Tujuan |
@@ -22,7 +22,8 @@ dengan ikon dan nama sendiri.
 | Riset Keyword | `riset-keyword/` | https://risetkeyword.streamlit.app/ |
 
 ## Mengganti link atau ikon
-- Link: edit `var TARGET = "..."` di `index.html` folder terkait.
+- Link: edit alamat di `index.html` folder terkait (`<iframe src=...>`; khusus `toko` bagian `var TARGET`).
+- Toko memakai redirect karena Shopee tidak bisa di-iframe, jadi toolbar browser mungkin tetap muncul di sana.
 - Ikon: ganti `apple-touch-icon.png` (180x180), `icon-192.png`, `icon-512.png`.
 - Setelah ganti ikon, hapus ikon lama dari Layar Utama lalu tambahkan lagi
   (iOS menyimpan ikon lama di cache).

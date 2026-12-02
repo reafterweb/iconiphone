@@ -1,58 +1,24 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Posting</title>
+<meta charset="UTF-8">
+<title>Posting</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
-  <link rel="icon" type="image/png" href="icon-192.png">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="manifest" href="manifest.json">
-  <meta name="theme-color" content="#1f50ea">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <meta name="apple-mobile-web-app-title" content="Posting">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Posting">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="manifest" href="manifest.json">
 
-  <style>
-    :root { --blue:#1f50ea; }
-    html,body { height:100%; margin:0; }
-    body {
-      display:flex; flex-direction:column; align-items:center; justify-content:center;
-      gap:16px; padding:24px; box-sizing:border-box; text-align:center;
-      font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-      background:#fff; color:#1b1b1f;
-    }
-    img { width:96px; height:96px; border-radius:22px; }
-    h1 { margin:0; font-size:1.4rem; }
-    p { margin:0; max-width:320px; color:#555; line-height:1.5; font-size:.95rem; }
-    a.btn {
-      background:var(--blue); color:#fff; text-decoration:none; font-weight:600;
-      padding:12px 24px; border-radius:12px;
-    }
-    @media (prefers-color-scheme: dark) {
-      body { background:#111; color:#f2f2f2; } p { color:#aaa; }
-    }
-  </style>
-
-  <script>
-    var TARGET = "https://script.google.com/macros/s/AKfycbzQlgo2djceB8j9Idn-32AyKfbbugzAGNkuXfQRdGtiB6147Gz_oywi5f8SPUGGO__r/exec";
-
-    // Redirect hanya saat dibuka dari ikon Layar Utama (mode standalone).
-    // Kalau dibuka lewat Safari, halaman ini tampil supaya bisa di-"Add to Home Screen".
-    var isStandalone =
-      window.matchMedia("(display-mode: standalone)").matches ||
-      window.navigator.standalone === true;
-
-    if (isStandalone) {
-      window.location.replace(TARGET);
-    }
-  </script>
+<style>
+  html, body { margin:0; height:100%; background:#fff; overflow:hidden; }
+  iframe { position:fixed; inset:0; width:100%; height:100%; border:0; }
+</style>
 </head>
 <body>
-  <img src="icon-192.png" alt="Posting">
-  <h1>Posting</h1>
-  <p>Tambahkan ke Layar Utama lewat tombol Bagikan di Safari, lalu buka dari ikonnya.</p>
-  <a class="btn" href="https://script.google.com/macros/s/AKfycbzQlgo2djceB8j9Idn-32AyKfbbugzAGNkuXfQRdGtiB6147Gz_oywi5f8SPUGGO__r/exec">Buka Posting</a>
+<iframe src="https://script.google.com/macros/s/AKfycbzQlgo2djceB8j9Idn-32AyKfbbugzAGNkuXfQRdGtiB6147Gz_oywi5f8SPUGGO__r/exec" allow="clipboard-write; camera; microphone"></iframe>
 </body>
 </html>
